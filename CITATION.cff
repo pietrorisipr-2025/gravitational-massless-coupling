@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the exact GMC preprint version. This is a substantially AI-assisted, non-peer-reviewed investigation with conditional results."
+title: "Gravitating radiation without rest mass: conditional obstructions to dynamical and optical cosmic acceleration"
+authors:
+  - family-names: Risi
+    given-names: Pietro
+    affiliation: Independent research
+version: "0.53.0"
+doi: "10.5281/zenodo.24981166"
+url: "https://zenodo.org/records/24981166"
+repository-code: "https://github.com/pietrorisipr-2025/gravitational-massless-coupling"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - massless radiation
+  - Horndeski vector-tensor gravity
+  - cosmic acceleration
+  - disformal metrics
+  - redshift
+  - energy conditions
+  - computational reproducibility
+  - AI-assisted research
